@@ -1,0 +1,6 @@
+{
+  "name": "Wyatt Bespoke Joinery",
+  "description": "Discover bespoke furniture, custom-built joinery and professional kitchen fitting from Wyatt Bespoke Joinery in Worcestershire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
